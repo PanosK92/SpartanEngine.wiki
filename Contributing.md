@@ -9,6 +9,6 @@ Therefore, I only have a few things for you to keep in mind:
 - Variables should be named like_this instead of likeThis.
 - You can use tabs, the project has been configured to replace them with 4 spaces, so the code will look the same everywhere.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
-<br/>m_matrix       = Matrix::Identity;
+<br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
 <br/>m_matrix_local = Matrix::Identity;
-<br/>m_parent       = nullptr;
+<br/>m_parent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= nullptr;
