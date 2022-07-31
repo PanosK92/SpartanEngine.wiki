@@ -8,3 +8,5 @@
 
 3. If everything went well, the console window should close and you should now have Visual Studio solution.
 ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/assets/github/compile_3.png)
+
+4. That's it, you can build and run from Visual Studio.
