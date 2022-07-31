@@ -7,7 +7,7 @@ Therefore, I only have a few things for you to keep in mind:
 - Use auto only where it's necessary, a good example is an iterator which might have a type that's not so readable.
 - Comments are not bad, but if you can name your code better, maybe you could avoid some of them.
 - Variables should be named like_this instead of likeThis.
-- You can use tabs, the project has been configured to replace them with 4 spaces, this way a consistent look is always maintained.
+- You can use tabs, the project has been configured to replace them with 4 spaces, so a consistent look is always maintained.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
 <br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
 <br/>m_matrix_local = Matrix::Identity;
