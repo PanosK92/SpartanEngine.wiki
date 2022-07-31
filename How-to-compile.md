@@ -1,1 +1,1 @@
-Hello
+After you clone this repository, at it's root directory, you will see the following:
