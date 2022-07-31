@@ -1,4 +1,6 @@
-1. After you clone this repository, at it's root directory, you will see 3 scripts, each one corresponding to generating a Visual Studio solution which will be using, D3D11, D3D12 or Vulkan.
+1. After you clone this repository, at it's root directory, you will see 3 scripts.
+Each script corresponds to generating a Visual Studio 2022 solution using, D3D11, D3D12 or Vulkan, respectively.
+D3D12 is still under development and won't render, generate this solution only if you want to contribute.
 
 ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/assets/github/compile_1.png)
 
