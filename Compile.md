@@ -1,6 +1,6 @@
 1. If you are running on windows, [download](https://www.python.org/downloads/) and install python.
 
-2. After you clone this repository, at it's root directory, you will see 3 scripts.
+2. After you clone this repository, at it's root directory, you will see 3 python scripts.
 <br/>Each script corresponds to generating a Visual Studio 2022 solution using, D3D11, D3D12 or Vulkan, respectively.
 <br/>D3D12 is still under development and won't render, generate this solution only if you want to contribute.
 
