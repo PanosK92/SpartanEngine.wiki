@@ -11,6 +11,7 @@
 ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/assets/github/compile_2.png)
 
 4. After the console window closes you should have Visual Studio solution.
+
 ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/assets/github/compile_3.png)
 
 5. That's it, you can build and run from Visual Studio.
