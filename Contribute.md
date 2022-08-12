@@ -4,7 +4,7 @@ I more than happy for anyone to contribute. So feel free to choose anything you 
 Therefore, I only have a few things for you to keep in mind:
 # Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
-- If **auto** is used, the type must be deducible deducible by eye and it must be making the code simpler, a good example is an iterator.
+- If **auto** is used, the type must be deducible deducible by eye. Long iterator types can always be replaced with auto.
 
 # Flexibility
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
