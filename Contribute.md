@@ -1,7 +1,7 @@
 I more than happy for anyone to contribute. So feel free to choose anything you would like to add/fix.
-<br/>Coding manifestos is not something I'm a fan of, so I won't be sharing a thousand rules, but I am a fan of simplicity and consistency.
-
+<br/><br/>Coding manifestos is not something I'm a fan of, so I won't be sharing a thousand rules, but I am a fan of simplicity and consistency.
 Therefore, I only have a few things for you to keep in mind:
+
 # Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - If **auto** is used, the type must be deducible deducible by eye. Long iterator types can always be replaced with auto.
