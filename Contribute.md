@@ -4,9 +4,9 @@ I more than happy for anyone to contribute. So feel free to choose anything you 
 Therefore, I only have a few things for you to keep in mind:
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
-- Use auto only where it's necessary, a good example is an iterator which might have a type that's not so readable.
+- Use auto only when type is deducible by eye, a good example is an iterator which might have a type that's not so readable.
 - Comments are not bad, but if you can name your code better, maybe you could avoid some of them.
-- Variables should be named like_this instead of likeThis.
+- Variables should be named like_this instead of likeThis, it's closer to natural language and can be easier for our brains.
 - You can use tabs, the project will automatically replace them with 4 spaces, so a consistent look is always maintained.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
 <br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
