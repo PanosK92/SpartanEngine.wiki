@@ -12,7 +12,7 @@ Coding manifestos is not something I believe in. There is value to them, but the
 
 # Flexibility
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
-- You can use tabs or spaces. The project will automatically replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
+- You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
 
 # Readability
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
