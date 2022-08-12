@@ -1,8 +1,10 @@
 I more than happy for anyone to contribute. So feel free to choose anything you would like to add/fix, and do a pull request.
 
-Coding manifestos is not something I believe in. There is value to them, but they claim more focus than I would like, focus that could be spend solving problems. The key lies in balance, we need enough rules to ensure a productive level of consistency, but not more than that.
+Coding manifestos is not something I believe in. There is value to them, but they claim more focus than I would like, focus that is better invested on solving problems. The key lies in balance, we need enough rules to ensure a productive level of consistency, but not more than that.
 
-Therefore, only try to keep the following guidelines in mind.
+<img width="512" src="https://kristentwardowski.files.wordpress.com/2016/10/giant_book_m_peterka.jpg">
+
+<br/>Therefore, only try to keep the following guidelines in mind.
 
 # Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
