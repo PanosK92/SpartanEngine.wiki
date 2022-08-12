@@ -1,6 +1,8 @@
 I more than happy for anyone to contribute. So feel free to choose anything you would like to add/fix, and do a pull request.
-<br/><br/>Coding manifestos is not something I'm a fan of, so I won't be sharing a thousand rules, but I am a fan of simplicity and consistency.
-Therefore, I only have a few things for you to keep in mind.
+
+Coding manifestos is not something I believe in. There is value to them, but they claim more focus than I would like, focus that could be spend solving problems. The key lies in balance, we need enough rules to ensure a productive level of consistency, but not more than that.
+
+Therefore, only try to keep the following guidelines in mind.
 
 # Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
