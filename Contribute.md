@@ -16,7 +16,7 @@ Coding manifestos is not something I believe in. There is value to them, but the
 
 # Readability
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
-- Variables should be named like_this instead of likeThis, it's closer to natural language and can be easier for our brains.
+- Variables should be named like_this instead of likeThis, it's closer to natural language and easier for our brains to read.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
 <br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
 <br/>m_matrix_local = Matrix::Identity;
