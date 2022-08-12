@@ -1,6 +1,6 @@
 I more than happy for anyone to contribute. So feel free to choose anything you would like to add/fix.
 <br/><br/>Coding manifestos is not something I'm a fan of, so I won't be sharing a thousand rules, but I am a fan of simplicity and consistency.
-Therefore, I only have a few things for you to keep in mind:
+Therefore, I only have a few things for you to keep in mind.
 
 # Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
