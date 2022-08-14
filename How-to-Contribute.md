@@ -4,21 +4,22 @@ You can work on anything you like, from hardcore graphics stuff to tweaking the 
 If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
 I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
+# Coding conventions
 Coding manifestos is not something I believe in. There is value to them, but they claim more focus than I would like, focus that is better invested on solving problems. The key lies in balance, we need enough rules to ensure a productive level of consistency, but not more than that.
 
 <img width="512" src="https://kristentwardowski.files.wordpress.com/2016/10/giant_book_m_peterka.jpg">
 
 <br/>Therefore, only try to keep the following guidelines in mind.
 
-# Simplicity
+## Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - If **auto** is used, the type must be deducible deducible by eye. Long iterator types can always be replaced with auto.
 
-# Flexibility
+## Flexibility
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
 - You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
 
-# Readability
+## Readability
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
 - Variables should be named **like_this** instead of **likeThis**, it's closer to natural language and easier for our brains to read.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
