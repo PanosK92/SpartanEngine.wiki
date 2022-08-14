@@ -14,7 +14,7 @@ Coding manifestos is not something I believe in. There is value to them, but the
 ## Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - If **auto** is used, the type must be deducible deducible by eye. Long iterator types can always be replaced with auto.
-- Avoid defensive programming, use asserts everywhere, if one asserts pops up, stop and fix it.
+- Avoid defensive programming, use asserts everywhere, if one asserts pops up, please stop and try to fix it.
 
 ## Flexibility
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
