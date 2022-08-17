@@ -27,3 +27,4 @@ Coding manifestos is not something I believe in. There is value to them, but the
 <br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
 <br/>m_matrix_local = Matrix::Identity;
 <br/>m_parent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= nullptr;
+<br/>A Visual Studio extension that does this for you can be found [here](https://marketplace.visualstudio.com/items?itemName=cpmcgrath.Codealignment).
