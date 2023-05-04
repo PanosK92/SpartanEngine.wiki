@@ -1,6 +1,6 @@
 I more than happy for anyone to contribute. 
 
-You can work on anything you like, from hardcore graphics stuff to tweaking the color of a button the editor.
+You can work on anything you like, from hardcore graphics stuff to tweaking the color of a button in the editor.
 If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
 I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
