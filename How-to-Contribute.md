@@ -4,13 +4,6 @@ You can work on anything you like, from hardcore graphics stuff to tweaking the 
 If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
 I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
-# Coding conventions
-Coding manifestos is not something I believe in. There is value to them, but they claim more focus than I would like, focus that is better invested on solving problems. The key lies in balance, we need enough rules to ensure a productive level of consistency, but not more than that.
-
-<img width="512" src="https://kristentwardowski.files.wordpress.com/2016/10/giant_book_m_peterka.jpg">
-
-<br/>Therefore, only try to keep the following guidelines in mind.
-
 ## Simplicity
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - Avoid [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming), use asserts everywhere, if one asserts pops up, please stop and try to fix it.
@@ -24,7 +17,23 @@ Coding manifestos is not something I believe in. There is value to them, but the
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
 - Variables should be named **like_this** instead of **likeThis**, it's closer to natural language and easier for our brains to read.
 - When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
-<br/>m_matrix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= Matrix::Identity;
-<br/>m_matrix_local = Matrix::Identity;
-<br/>m_parent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= nullptr;
-<br/>A Visual Studio extension that does this for you can be found [here](https://marketplace.visualstudio.com/items?itemName=cpmcgrath.Codealignment).
+```
+m_matrix       = Matrix::Identity;
+m_matrix_local = Matrix::Identity;
+m_parent       = nullptr;
+```
+A Visual Studio extension that automatically aligns like this can be found [here](https://marketplace.visualstudio.com/items?itemName=cpmcgrath.Codealignment).
+
+## If statements
+If statements should always have brackets, the brackets should be on their own lines, like so:
+```
+if (condition)
+{
+    // test
+}
+```
+The only exception is the early exit if statements, which can have no brackets, like so:
+```
+if (condition)
+    return
+```
