@@ -27,7 +27,7 @@ If statements should always have brackets, the brackets should be on their own l
 ```
 if (condition)
 {
-    // test
+    // code
 }
 ```
 The only exception is the early exit if statements, which can have no brackets, like so:
