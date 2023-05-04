@@ -4,19 +4,17 @@ You can work on anything you like, from hardcore graphics stuff to tweaking the 
 If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
 I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
-## Simplicity
+## General guidelines
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - Avoid [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming), use asserts everywhere, if one asserts pops up, please stop and try to fix it.
 - If **auto** is used, the type must be deducible deducible by eye. Long iterator types can also be replaced with auto.
-
-## Flexibility
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
 - You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
-
-## Readability
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
 - Variables should be named **like_this** instead of **likeThis**, it's closer to natural language and easier for our brains to read.
-- When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
+
+## Alignment
+When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
 ```
 m_matrix       = Matrix::Identity;
 m_matrix_local = Matrix::Identity;
