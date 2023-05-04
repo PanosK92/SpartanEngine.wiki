@@ -11,7 +11,13 @@ I regularly open issues myself, not only to keep track of them but also for peop
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
 - You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
-- Variables should be named **like_this** instead of **likeThis**, it's closer to natural language and easier for our brains to read.
+
+## Naming
+Variables should be named using the snake_case naming convention.
+```
+bool name_like_this; // do this
+```
+It's closer to natural language and easier for our brains to read.
 
 ## Alignment
 When you are initialising a lot of variables, try to align them, in a symmetrical manner, like so:
