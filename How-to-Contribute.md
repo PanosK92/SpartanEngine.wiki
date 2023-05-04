@@ -11,11 +11,12 @@ I regularly open issues myself, not only to keep track of them but also for peop
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
 - You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
 - Use comments, but if you can name your code good enough, so that it doesn't need to be commented, that's ideal.
+- If a class doesn't need to have multiple instances, make it static. Don't invite unnecessary complexity.
 
 ## Naming
 Variables should be named using the snake_case naming convention.
 ```
-bool name_like_this; // do this
+bool name_like_this;
 ```
 It's closer to natural language and easier for our brains to read.
 
