@@ -45,5 +45,5 @@ if (condition)
     return
 ```
 
-## Const Correctness
+## Const correctness
 Try to use const for function parameters, if needed. But don't worry all that much about const correctness.
