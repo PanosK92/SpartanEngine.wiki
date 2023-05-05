@@ -1,10 +1,9 @@
 I am happy for anyone to contribute. 
-
 You can work on anything you like, from hardcore graphics stuff to tweaking the color of a button in the editor.
-If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
-I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
-You can also [join our Discord server](https://discord.gg/TG5r2BS), a growing community of 200+ members, where you can ask for ideas on what to do.
+If you need ideas on what to do:
+- Have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section. I regularly open issues myself, not only to keep track of them but also for people to tackle them.
+- You can also [join our Discord server](https://discord.gg/TG5r2BS), a growing community of 200+ members, where you can ask for ideas on what to do.
 
 Below you can find some general guidelines and coding style examples.
 
