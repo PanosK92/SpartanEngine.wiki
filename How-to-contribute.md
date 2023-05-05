@@ -4,6 +4,8 @@ You can work on anything you like, from hardcore graphics stuff to tweaking the 
 If you need ideas on what to do, have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section.
 I regularly open issues myself, not only to keep track of them but also for people to tackle them.
 
+Below you can find some general guidelines and coding style examples.
+
 ## General guidelines
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
 - Avoid [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming), instead use asserts everywhere (offensive), if an assert pops up, it should be fixed asap.
