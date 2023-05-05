@@ -42,3 +42,6 @@ The only exception is the early exit if statements, which can have no brackets, 
 if (condition)
     return
 ```
+
+## Const Correctness
+Try to use const for function parameters, if needed.
