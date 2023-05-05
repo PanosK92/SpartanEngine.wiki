@@ -6,7 +6,7 @@ I regularly open issues myself, not only to keep track of them but also for peop
 
 ## General guidelines
 - Try to follow the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle whenever possible.
-- Avoid [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming), instead use asserts everywhere (offensive), if an assert pops up, it should be fixed on the spot.
+- Avoid [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming), instead use asserts everywhere (offensive), if an assert pops up, it should be fixed asap.
 - If **auto** is used, the type must be deducible deducible by eye. Long iterator types can also be replaced with auto.
 - Choose the right tool for the job. Abstain from dogmas like "Only use orthodox C++" or "Only use modern C++".
 - You can use tabs or spaces. The project will replace all tabs with 4 spaces, so a consistent look is maintained across IDEs.
