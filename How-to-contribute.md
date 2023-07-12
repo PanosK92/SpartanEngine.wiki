@@ -3,7 +3,7 @@ You can work on anything you like, from hardcore graphics stuff to tweaking the 
 
 If you need ideas on what to do:
 - Have a look at the [issues](https://github.com/PanosK92/SpartanEngine/issues) section. I regularly open issues myself, to keep track of them and also for people to tackle them.
-- You can also [join our Discord server](https://discord.gg/TG5r2BS), a growing community of 200+ members, where you can ask for ideas on what to do.
+- You can also [join our Discord server](https://discord.gg/TG5r2BS), a growing community of 250+ members, where you can ask for ideas on what to do.
 - The read me page has a [roadmap section](https://github.com/PanosK92/SpartanEngine#roadmap), that's also a way to see what things you could help with.
 
 Below you can find some general guidelines and coding style examples.
@@ -49,3 +49,6 @@ if (condition)
 
 ## Const correctness
 Try to use const for function parameters, if needed. But don't worry all that much about const correctness.
+
+## Workflow
+Fork, work and do a pull request.
