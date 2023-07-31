@@ -47,7 +47,7 @@ if (condition)
 Try to use const for function parameters, if needed. But don't worry too much about const correctness.
 
 # Workflow
-Fork, work, and submit a pull request.
+Clone, work, submit a pull request.
 
 # Perks upon contribution
 Once recognized as a contributor, you will be granted the following perks:
