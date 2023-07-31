@@ -51,7 +51,6 @@ Fork, work, and submit a pull request.
 
 # Perks upon contribution
 Once recognized as a contributor, you will be granted the following perks:
-* Knowledge.
 * A permanent place in the contributors window. The entry will include your full name and a referral link.<div align="left"><img src="https://github.com/PanosK92/SpartanEngine/blob/master/assets/github/window_contributors.jpg" width="720"></div>
 * A personal shoutout from me on both X (Twitter) and LinkedIn.
 * The role of "Spartan", should you be a member of the Discord server.
