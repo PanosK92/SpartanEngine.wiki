@@ -2,8 +2,8 @@
 
 2. [Download](https://www.python.org/downloads/) and install python.
 
-3. At the root directory you will see 3 python scripts.
-<br/>Each script corresponds to generating a Visual Studio 2022 solution using, D3D11, D3D12 or Vulkan, respectively.
+3. At the root directory you will see 2 python scripts.
+<br/>Each script corresponds to generating a Visual Studio 2022 solution using Vulkan or D3D12.
 <br/>**Warning:** D3D12 is still under development and won't render, generate this solution only if you want to contribute.
 
 ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/assets/github/compile_1.png)
