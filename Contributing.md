@@ -48,13 +48,3 @@ Try to use const for function parameters, if needed. But don't worry too much ab
 
 # Workflow
 Clone, work, submit a pull request.
-
-# Perks of contribution
-Once recognized as a contributor, you will be granted the following perks:
-* A permanent place in the contributors window. The entry will include your full name and a referral link.<div align="left"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.jpg" width="720"></div>
-* A personal shoutout from me on both X (Twitter) and LinkedIn.
-* The role of "Spartan", should you be a member of the Discord server.
-* Connections with some established tech industry people (who are Discord members).
-
-A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
-The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor.
