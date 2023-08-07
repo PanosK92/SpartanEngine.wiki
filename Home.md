@@ -1,6 +1,6 @@
-Welcome to the SpartanEngine wiki! Feel free to edit and contribute!
+Welcome to the Spartan Engine wiki! Feel free to edit and contribute!
 
 # Index
-- [[How to compile|How to Compile]]
-- [[How to contribute|How to Contribute]]
+- [[Compiling|Compiling]]
+- [[Contributing|Contributing]]
 - [[Dependencies|Dependencies]]
