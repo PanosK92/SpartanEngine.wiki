@@ -47,4 +47,4 @@ if (condition)
 Try to use const for function parameters, if needed. But don't worry too much about const correctness.
 
 # Workflow
-Clone, work, submit a pull request.
+Clone/fork, work, submit a pull request.
