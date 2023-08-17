@@ -6,3 +6,5 @@ Once recognized as a contributor, you will be granted the following perks:
 
 A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
 The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor.
+
+These perks are available to help the contributors (networking) and a build a community of Spartans.
