@@ -1,5 +1,5 @@
 Once recognized as a contributor, you will be granted the following perks:
-* A permanent place in the contributors window. The entry will include your full name and a referral link.<div align="left"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.jpg" width="720"></div>
+* A permanent place in the contributors window. The entry will include your full name and a referral link.<div align="left"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors_2.jpg" width="720"></div>
 * A shoutout from me on both X (Twitter) and LinkedIn.
 * The role of "Spartan", should you be a member of the Discord server.
 * Connections with some established tech industry people (who are Discord members).
