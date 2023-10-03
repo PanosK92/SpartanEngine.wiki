@@ -10,4 +10,4 @@ The higher the value of the contribution(s), the higher the probability that you
 
 The "premium" classification is reserved for top-tier work, which goes beyond bug fixing, a commit like that will typically be a brand new future.
 
-These perks are available to help the contributors (networking) and build a community.
+These perks are available to help the contributors (networking) and to help Spartan (build a community).
