@@ -1,1 +1,1 @@
-Welcome to the SpartanEngine wiki!
+Welcome to the Spartan Engine wiki!
