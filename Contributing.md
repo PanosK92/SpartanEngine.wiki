@@ -1,1 +1,1 @@
-Please go here
+Please go [here](https://github.com/PanosK92/SpartanEngine/blob/master/contributing.md)
