@@ -5,9 +5,9 @@ Once recognized as a contributor, you will be granted the following perks:
 * Connections with some established tech industry people (who are Discord members).
 * Occasionally I'll do steam key giveaways. This applies to "premium" commits and only when I have a key.
 
-Current steam key availability: Starfield
-
 A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
 The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor.
+
+Current steam key availability: Starfield
 
 These perks are available to help the contributors (networking) and build a community.
