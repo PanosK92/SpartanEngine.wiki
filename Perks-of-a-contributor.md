@@ -3,8 +3,7 @@ Once recognized as a contributor, you will be granted the following perks:
 * A shoutout from me on both X (Twitter) and LinkedIn.
 * The role of "Spartan", should you be a member of the Discord server.
 * Connections with some established tech industry people (who are Discord members).
-* "Premium" commits can potentially be awarded with a steam key. Current steam key availability: **Starfield**
-I buy the keys myself, sometimes I might be gifted one.
+* "Premium" commits can potentially be awarded with a steam key (I buy the keys myself, sometimes I might be gifted one). Current steam key availability: **Starfield**
 
 A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
 The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor. 
