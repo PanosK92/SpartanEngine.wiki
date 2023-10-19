@@ -7,7 +7,7 @@ Once recognized as a contributor, you will be granted the following perks:
 
 
 <img align="left"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors_2.jpg" width="640">
-<img align="right"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" width="550">
+<img align="left"><img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" width="640">
 
 A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
 The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor. 
