@@ -1,7 +1,7 @@
 Once recognized as a contributor, you will be granted the following perks:
 * A permanent place in the contributors window. The entry will include your full name and a referral link.
 * A shoutout from me on both X (Twitter) and LinkedIn.
-* "Premium" commits can **potentially** be awarded with a steam key (I buy the keys, when I can afford them, so it won't happen for everyone).
+* "Premium" commits can **potentially** be awarded with a steam key (I buy the keys, when I can afford it, so it won't happen for everyone).
 * Connections with some established tech industry people (who are Discord members).
 * The role of "Spartan", should you be a member of the Discord server.
 
