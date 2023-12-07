@@ -1,4 +1,6 @@
-Once recognized as a contributor, you will be granted the following perks:
+Contributions that add significant value to the project, either through fixing bugs or introducing new functionality, can earn you a range of perks. The likelihood of being recognized as a contributor increases with the value and impact of your contributions. Additionally, exceptional contributions that extend beyond mere bug fixes are classified as 'premium.' These contributions often involve creating groundbreaking features and set a higher standard of quality. It's important to note that the benchmark for what constitutes a noteworthy contribution is dynamic. As contributors consistently deliver increasingly superior work, the standards for earning perks naturally evolve. This continuous improvement creates an equilibrium in perk attainment, ensuring that rewards are aligned with the current level of collective expertise and effort within the community.
+
+Perks:
 * A permanent place in the contributors window. The entry will include your full name and a referral link.
 * A shoutout from me on both X (Twitter) and LinkedIn.
 * Premium commits **may be** awarded with a steam key (I buy the keys, when I can afford it, so it won't happen for everyone).
@@ -7,10 +9,5 @@ Once recognized as a contributor, you will be granted the following perks:
 
 | ![Contributors Window](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png) | ![Contributors List](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors_2.jpg) |
 |:--------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
-
-A contribution (or series of contributions) will grant you these perks if value is added to the project via fixing a bug or adding functionality.
-The higher the value of the contribution(s), the higher the probability that you will be recognized as a contributor. The "premium" classification is reserved for top-tier work, which goes beyond bug fixing, a commit like that will typically be a brand-new future.
-
-Note: On top of all that, you have to remember that this is all relative, meaning that if contributors keep doing better and better work, they raise the bar for everyone.
 
 These perks are available to help the contributors (networking) and to help Spartan (build a community).
