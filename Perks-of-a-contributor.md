@@ -4,8 +4,8 @@ Perks:
 * A permanent place in the contributors window. The entry will include your full name and a referral link.
 * A shoutout from me on both X (Twitter) and LinkedIn.
 * Premium commits **may be** awarded with a steam key (I buy the keys, when I can afford it, so it won't happen for everyone).
-* Connections with some established tech industry people (who are Discord members).
 * The role of "Spartan", should you be a member of the Discord server.
+* Connections with some established tech industry people (who are Discord members).
 * With all the above, you'll be better recognisable in the Spartan's Jobs Discord channel, a place for job posters and seekers.
 
 | ![Contributors Window](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png) | ![Contributors List](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors_2.jpg) |
