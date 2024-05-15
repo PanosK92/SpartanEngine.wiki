@@ -1,4 +1,4 @@
-## Criteria
+### Criteria
 
 Significant contributions to the project, such as fixing bugs or adding new features, can earn you various perks. The more valuable and impactful your contributions, the higher the chance of being recognized.
 
