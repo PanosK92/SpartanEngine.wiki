@@ -22,7 +22,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
     - Connections with some established tech industry people (who are Discord members)
     - Better recognizability in the Spartan's Jobs Discord channel, a place for job posters and seekers
 
-| ![Contributors Window](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png) | ![Contributors List](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors_2.jpg) |
+| ![Contributors Window](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png) | ![Contributors List](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.png) |
 |:--------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
 
 These perks are designed to help contributors with networking and to build a strong community around Spartan.
