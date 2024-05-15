@@ -25,6 +25,5 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
 Editor -> Help -> About
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_about.png" alt="Contributors List">
  
-These perks are designed to help contributors with networking and to build a strong community around Spartan!
-
+All these traits are there build a community and help you, be smart, post about your work, elevate yourself by showing these accomplishments.
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" alt="Contributors Window">
