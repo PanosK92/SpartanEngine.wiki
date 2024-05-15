@@ -17,9 +17,9 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
   - **Perks**:
     - All Hoplite perks
     - A shoutout from me on both X (Twitter) and LinkedIn
-    - Premium commits **may be** awarded with a Steam key (Note: I buy the keys when I can afford it, so it won't happen for everyone)
     - Connections with some established tech industry people (who are Discord members)
     - Better recognizability in the Spartan's Jobs Discord channel, a place for job posters and seekers
+    - Premium commits **may be** awarded with a Steam key (Note: I buy the keys when I can afford it, so it won't happen for everyone)
 
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.png" alt="Contributors List">
