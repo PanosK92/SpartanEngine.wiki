@@ -12,9 +12,8 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
     - A permanent place in the contributors window, including your full name and a referral link
     - Discord role
 
-<div style="display: flex; justify-content: center; gap: 20px;">
- <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.png" alt="Contributors List" width="755">
- <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" alt="Contributors Window" width="400">
-</div>
+<img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.png" alt="Contributors List">
+ 
+These perks are designed to help contributors with networking and to build a strong community around Spartan!
 
-These perks are designed to help contributors with networking and to build a strong community around Spartan.
+<img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" alt="Contributors Window">
