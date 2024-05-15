@@ -26,4 +26,5 @@ Editor -> Help -> About
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_about.png" alt="Contributors List">
  
 The perks aim to build a community and help you, be smart, elevate yourself by posting about these accomplishments!
+
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" alt="Contributors Window">
