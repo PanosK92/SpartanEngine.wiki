@@ -13,7 +13,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
     - Discord role
 
 - **Spartan**:
-  - **How to Obtain**: Make code contributions that fix bugs or add significant new functionality.
+  - **How to Obtain**: Make code contributions that fix or add significant new functionality.
   - **Perks**:
     - All Hoplite perks
     - A shoutout from me on both X (Twitter) and LinkedIn
