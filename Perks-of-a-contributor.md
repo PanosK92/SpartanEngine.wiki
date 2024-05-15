@@ -9,7 +9,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
 - **Hoplite**:
   - **How to Obtain**: Provide valuable insights, suggestions, or other non-code contributions that improve the project.
   - **Perks**:
-    - A permanent place in the contributors window, including your full name and a referral link
+    - A permanent place in the about window, including your full name and a referral link
     - Discord role
 
 - **Spartan**:
@@ -21,8 +21,9 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
     - Better recognizability in the Spartan's Jobs Discord channel, a place for job posters and seekers
     - Premium commits **may be** awarded with a Steam key (Note: I buy the keys when I can afford it, so it won't happen for everyone)
 
-<div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_contributors.png" alt="Contributors List">
+### About window
+Editor -> Help -> About
+<img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_about.png" alt="Contributors List">
  
 These perks are designed to help contributors with networking and to build a strong community around Spartan!
 
