@@ -10,6 +10,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
   - **How to Obtain**: Provide valuable insights, suggestions, or other non-code contributions that improve the project.
   - **Perks**:
     - A permanent place in the about window, including your full name and a referral link
+    - You can post about your work and credit on social.
     - Discord role
 
 - **Spartan**:
