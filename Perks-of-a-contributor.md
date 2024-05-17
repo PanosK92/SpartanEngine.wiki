@@ -26,6 +26,6 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
 Editor -> Help -> About
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/window_about_2.png" alt="Contributors List">
  
-The perks are there to grow the community and help you. Be smart, elevate yourself by posting about your accomplishments here!
+The perks are there to grow the community and help you. Be smart, elevate yourself by posting about your accomplishments!
 
 <img src="https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/contributors.png" alt="Contributors Window">
