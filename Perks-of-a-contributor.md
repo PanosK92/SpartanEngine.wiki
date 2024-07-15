@@ -11,6 +11,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
   - **Perks**:
     - A permanent place in the about window, including your full name and a referral link
     - You can post about your work and credit on social.
+    - Connections with some established tech industry people (who are Discord members)
     - Discord role
 
 - **Spartan**:
@@ -18,7 +19,6 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
   - **Perks**:
     - All Hoplite perks
     - A shoutout from me on both X (Twitter) and LinkedIn
-    - Connections with some established tech industry people (who are Discord members)
     - Better recognizability in the Spartan's Jobs Discord channel, a place for job posters and seekers
     - Premium commits **may be** awarded with a Steam key (Note: I buy the keys when I can afford it, so it won't happen for everyone)
 
