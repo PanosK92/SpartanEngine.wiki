@@ -1,3 +1,0 @@
-- Windows 10/11 and a modern/dedicated GPU. The engine targets high-end machines.
-- For Vulkan builds, to have validation layers, make sure that you have the latest [SDK](https://vulkan.lunarg.com/sdk/home).
-- For DirectX builds, make sure that you have the latest [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/).
