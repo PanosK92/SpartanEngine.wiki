@@ -1,4 +1,4 @@
-1. [Download](https://visualstudio.microsoft.com/) and install the ### **latest** Visual Studio.
+1. [Download](https://visualstudio.microsoft.com/) and install the latest Visual Studio.
 2. [Download](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/) and install the latest Windows SDK.
 3. [Download](https://www.python.org/downloads/) and install python.
 
