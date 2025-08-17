@@ -18,7 +18,7 @@ Exceptional contributions that go beyond basic fixes are classified as 'premium'
   - **How to Obtain**: Make code contributions that fix or add significant new functionality.
   - **Perks**:
     - All Hoplite perks
-    - A shoutout from me on both X (Twitter) and LinkedIn
+    - A shoutout from me on X and permission.
     - Better recognizability in the Spartan's Jobs Discord channel, a place for job posters and seekers
     - Premium commits **may be** awarded with a Steam key (Note: I buy the keys when I can afford it, so it won't happen for everyone)
 
