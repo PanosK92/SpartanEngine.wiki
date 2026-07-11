@@ -14,9 +14,10 @@
 
    On first run it automatically downloads and extracts the precompiled third-party libraries (~hundreds of MB from Dropbox) and stages everything under `binaries/`. No Python, no `pip`, no extra tooling, the engine ships with `premake5.exe` and `7z.exe` and that's all that's needed.
 
-   **Warning:**  
-   The D3D12 backend is still under active development and does not render yet. Generate it only if you plan to contribute or experiment.  
-   Same goes for the Linux build, it can compile, boot up and render the editor, use it only if you want to help finish it.
+   Vulkan is the primary Windows backend. DirectX 12 is also supported and can be selected when generating the project.
+
+   **Note:**  
+   The Linux build can compile, boot up and render the editor, use it only if you want to help finish it.
 
    ![](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/compile_1.png)
 
